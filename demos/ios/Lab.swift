@@ -111,6 +111,14 @@ class Lab: UIViewController, WKScriptMessageHandler, WKNavigationDelegate {
             }
             self?.send("{\"id\":\(id),\"error\":\(error != nil),\"value\":\(value ?? "null")}")
         }
+        if op == "demoLanguage" {
+            let defaults = UserDefaults.standard
+            if let language = args["language"] as? String, ["en", "zh"].contains(language) {
+                defaults.set(language, forKey: "demoLanguage")
+            }
+            reply(nil, defaults.string(forKey: "demoLanguage") == "zh" ? #""zh""# : #""en""#)
+            return
+        }
         if op == "export",let report=args["report"] as? String {
             let url=FileManager.default.temporaryDirectory.appendingPathComponent("IZ16-iOS-\(Int(Date().timeIntervalSince1970)).json")
             do {
