@@ -1,4 +1,5 @@
 import UIKit
+import CoreBluetooth
 import WebKit
 
 @main
@@ -46,6 +47,19 @@ class Lab: UIViewController, WKScriptMessageHandler, WKNavigationDelegate {
         let url = action.request.url
         decisionHandler((url?.isFileURL == true || url?.scheme == "about") ? .allow : .cancel)
     }
+    private var nearby: NearbyRings?
+    private func scanNearby() {
+        nearby?.stop()
+        nearby = NearbyRings { [weak self] device in
+            guard let self = self else { return }
+            if self.traceChecks { print("IZ16 nearby candidate") }
+            if let data = try? JSONSerialization.data(withJSONObject: ["type": "found", "value": device]) {
+                self.send(String(decoding: data, as: UTF8.self))
+            }
+        }
+        nearby?.start()
+    }
+
     private let traceChecks = CommandLine.arguments.contains("--trace-checks")
     private var lastStage = ""
 
@@ -72,8 +86,18 @@ class Lab: UIViewController, WKScriptMessageHandler, WKNavigationDelegate {
               let m = try? JSONSerialization.jsonObject(with:Data(raw.utf8)) as? [String:Any],
               let id=m["id"] as? Int,let op=m["op"] as? String,let args=m["args"] as? [String:Any],
               let data=try? JSONSerialization.data(withJSONObject:args) else { return }
+        if ["stopScan", "connect", "reconnect", "disconnect", "forget"].contains(op) {
+            nearby?.stop()
+        }
         let reply: FullRing.Reply = { [weak self] error,value in
-            if self?.traceChecks == true { print("IZ16 reply", op, error == nil) }
+            if op == "scan" && error == nil { self?.scanNearby() }
+            if self?.traceChecks == true {
+                print("IZ16 reply", op, error == nil)
+                if op == "state", let value = value,
+                   let state = try? JSONSerialization.jsonObject(with: Data(value.utf8)) as? [String: Any] {
+                    print("IZ16 saved", state["savedId"] is String)
+                }
+            }
             self?.send("{\"id\":\(id),\"error\":\(error != nil),\"value\":\(value ?? "null")}")
         }
         if op == "export",let report=args["report"] as? String {
@@ -90,7 +114,55 @@ class Lab: UIViewController, WKScriptMessageHandler, WKNavigationDelegate {
         }
     }
     func close() {
+        nearby?.stop()
         web.configuration.userContentController.removeScriptMessageHandler(forName:"IZ16")
         ring?.close { [self] _,_ in ring=nil }
+    }
+}
+
+
+// System-paired HID rings may stop advertising or only expose a cached name.
+private final class NearbyRings: NSObject, CBCentralManagerDelegate {
+    private let found: ([String: Any]) -> Void
+    private var manager: CBCentralManager?
+    private var seen = Set<UUID>()
+
+    init(found: @escaping ([String: Any]) -> Void) {
+        self.found = found
+    }
+
+    func start() {
+        manager = CBCentralManager(delegate: self, queue: .main)
+        DispatchQueue.main.asyncAfter(deadline: .now() + 15) { [weak self] in self?.stop() }
+    }
+
+    func stop() {
+        if manager?.isScanning == true { manager?.stopScan() }
+        manager?.delegate = nil
+        manager = nil
+    }
+
+    func centralManagerDidUpdateState(_ central: CBCentralManager) {
+        guard central.state == .poweredOn else { return }
+        for device in central.retrieveConnectedPeripherals(withServices: [CBUUID(string: "1812")]) {
+            report(device, advertised: nil, rssi: nil)
+        }
+        central.scanForPeripherals(withServices: nil)
+    }
+
+    func centralManager(_ central: CBCentralManager, didDiscover peripheral: CBPeripheral,
+                        advertisementData data: [String: Any], rssi RSSI: NSNumber) {
+        guard data[CBAdvertisementDataIsConnectable] as? Bool != false else { return }
+        report(peripheral, advertised: data[CBAdvertisementDataLocalNameKey] as? String, rssi: RSSI)
+    }
+
+    private func report(_ device: CBPeripheral, advertised: String?, rssi: NSNumber?) {
+        guard let name = [advertised, device.name].compactMap({ $0 }).first(where: {
+            let normalized = $0.trimmingCharacters(in: .whitespacesAndNewlines).uppercased()
+            return normalized.hasPrefix("BCL603") || normalized.hasPrefix("IZ16")
+        }), seen.insert(device.identifier).inserted else { return }
+        var item: [String: Any] = ["name": name, "id": device.identifier.uuidString]
+        if let rssi = rssi { item["rssi"] = rssi }
+        found(item)
     }
 }
