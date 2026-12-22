@@ -46,7 +46,25 @@ class Lab: UIViewController, WKScriptMessageHandler, WKNavigationDelegate {
         let url = action.request.url
         decisionHandler((url?.isFileURL == true || url?.scheme == "about") ? .allow : .cancel)
     }
+    private let traceChecks = CommandLine.arguments.contains("--trace-checks")
+    private var lastStage = ""
+
     func send(_ json: String) {
+        // Trace transitions only. Never print identifiers, readings or raw messages.
+        if traceChecks,
+           let event = try? JSONSerialization.jsonObject(with: Data(json.utf8)) as? [String: Any],
+           event["type"] as? String == "vitals",
+           let value = event["value"] as? [String: Any],
+           let kind = value["kind"] as? String {
+            let progress = (value["progress"] as? Int ?? 0) / 10 * 10
+            let done = value["completed"] as? Bool == true
+            let failed = value["error"] is String
+            let stage = "IZ16 check \(kind) progress=\(progress) completed=\(done) failed=\(failed)"
+            if stage != lastStage {
+                lastStage = stage
+                print(stage)
+            }
+        }
         web.callAsyncJavaScript("window.receive(JSON.parse(payload))",arguments:["payload":json],in:nil,in:.page,completionHandler:nil)
     }
     func userContentController(_ userContentController: WKUserContentController, didReceive message: WKScriptMessage) {
@@ -55,6 +73,7 @@ class Lab: UIViewController, WKScriptMessageHandler, WKNavigationDelegate {
               let id=m["id"] as? Int,let op=m["op"] as? String,let args=m["args"] as? [String:Any],
               let data=try? JSONSerialization.data(withJSONObject:args) else { return }
         let reply: FullRing.Reply = { [weak self] error,value in
+            if self?.traceChecks == true { print("IZ16 reply", op, error == nil) }
             self?.send("{\"id\":\(id),\"error\":\(error != nil),\"value\":\(value ?? "null")}")
         }
         if op == "export",let report=args["report"] as? String {

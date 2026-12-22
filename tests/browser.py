@@ -3,9 +3,21 @@ import os,subprocess
 cache=Path(os.environ['CACHE'])
 html=Path('demos/ios/lab.html').read_text()
 stub="""<script>
-const fakeState={connected:true,steps:21,battery:87,firmware:'secret_version',details:{}};
+let attempts=0;
+const fakeState={connected:false,steps:21,battery:87,firmware:'secret_version',details:{}};
 window.IZ16={postMessage(raw){
 const {id,op,args}=JSON.parse(raw);
+if(op==='prepare' && ++attempts===1){
+  queueMicrotask(()=>window.receive({id,error:true}));
+  return;
+}
+if(op==='scan'){
+  if(attempts>2){
+    for(let i=0;i<2;i++)window.receive({type:'found',value:{id:'test-device',name:'IZ16',rssi:-50}});
+  }
+  window.receive({type:'scanStopped'});
+}
+if(op==='connect' && args.id==='test-device')fakeState.connected=true;
 if(op==='export'){
 if(document.documentElement.scrollWidth>window.innerWidth)throw Error('overflow');const r=JSON.parse(args.report);
 if(r.rows.filter(x=>x.status==='passed').length===10&&!args.report.includes('secret_version')&&r.manual[0].status==='passed')document.title='EXPORT_OK';
@@ -13,7 +25,18 @@ if(r.rows.filter(x=>x.status==='passed').length===10&&!args.report.includes('sec
 const data={syncHistory:[{timestamp:123}],sleep:[{at:123,asleep:true}],clips:[]};
 queueMicrotask(()=>window.receive({id,value:data[op]??fakeState}));
 }};
-window.addEventListener('load',()=>setTimeout(()=>{
+window.addEventListener('load',()=>setTimeout(async()=>{
+const pause=()=>new Promise(done=>setTimeout(done,20));
+const scan=document.getElementById('scan'), hint=document.getElementById('discovery');
+scan.click();await pause();
+if(!hint.textContent.includes('蓝牙未就绪'))throw Error('Missing permission guidance');
+scan.click();await pause();
+if(!hint.textContent.includes('未发现'))throw Error('Missing empty state');
+scan.click();await pause();
+const matches=document.querySelectorAll('#devices button');
+if(matches.length!==1)throw Error('Expected one deduplicated device');
+matches[0].click();await pause();
+if(!fakeState.connected||document.querySelector('#devices button'))throw Error('Selection failed');
 document.getElementById('run').click();
 setTimeout(()=>{
 document.querySelector('[data-op=find]').click();
