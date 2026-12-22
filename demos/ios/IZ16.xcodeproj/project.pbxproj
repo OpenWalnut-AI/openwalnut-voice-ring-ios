@@ -1,0 +1,416 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		016E95AF50F5627E3681BC95 /* reactive_ble_mobile.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C59BC3EC7D9CBCCDABCD9AFC /* reactive_ble_mobile.framework */; };
+		0D35DD34C1561EDDA5209033 /* App.framework in Embed IZ16 */ = {isa = PBXBuildFile; fileRef = 09BA82D8C4CBAD29A5B5FC10 /* App.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		1782C54F4458C759200618A6 /* path_provider_foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D5A6F7BFB15B410C6A6B993E /* path_provider_foundation.framework */; };
+		248463134118A318BC09571B /* audioplayers_darwin.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6AF6C2E554DFBA77C9A16FDE /* audioplayers_darwin.framework */; };
+		357723A2A367E6911B0536F6 /* Protobuf.framework in Embed IZ16 */ = {isa = PBXBuildFile; fileRef = 3CEE1E899BFCF1462B948F6F /* Protobuf.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		3FE20781C2F80DD2F4DF1180 /* Protobuf.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3CEE1E899BFCF1462B948F6F /* Protobuf.framework */; };
+		558DC2F808FAE3BF9604887B /* Flutter.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 444C200586860178FD45B282 /* Flutter.framework */; };
+		57EF039B014375EC627537B2 /* permission_handler_apple.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1F0735037A74E07CBCC0FDF5 /* permission_handler_apple.framework */; };
+		58D3DD0055472E3DD4117D1F /* audioplayers_darwin.framework in Embed IZ16 */ = {isa = PBXBuildFile; fileRef = 6AF6C2E554DFBA77C9A16FDE /* audioplayers_darwin.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		6630C3436B27FCDB963E85D9 /* FullRing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19BE229BEF11DDEA9102F435 /* FullRing.swift */; };
+		6C5AD123C67362376D217977 /* SwiftProtobuf.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 71696D04009693354F524945 /* SwiftProtobuf.framework */; };
+		6E1D199FF92E5A2ABCDA0905 /* path_provider_foundation.framework in Embed IZ16 */ = {isa = PBXBuildFile; fileRef = D5A6F7BFB15B410C6A6B993E /* path_provider_foundation.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		723A7115CBB2BDF3F9C9703C /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 43B31C6276F71D80B290AC2E /* Foundation.framework */; };
+		7A89C1C7BFC4F29D94A780F7 /* reactive_ble_mobile.framework in Embed IZ16 */ = {isa = PBXBuildFile; fileRef = C59BC3EC7D9CBCCDABCD9AFC /* reactive_ble_mobile.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		83D95975E7505485574A363B /* device_info_plus.framework in Embed IZ16 */ = {isa = PBXBuildFile; fileRef = A9B697B51D607D1AD026C8D4 /* device_info_plus.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		93AEA0B6F39D803CB2C48CB4 /* FlutterPluginRegistrant.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8E46EB550525313D15F197E2 /* FlutterPluginRegistrant.framework */; };
+		9880B7889B073BD9B2DBAD61 /* Lab.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6641E38A1AD6580CCDE32DE /* Lab.swift */; };
+		A0A92E7A4996159BBCA68BCB /* lab.html in Resources */ = {isa = PBXBuildFile; fileRef = 06A10CA5AEDE32AF78132D23 /* lab.html */; };
+		B400727D81A72EB0F2E53F6E /* Flutter.framework in Embed IZ16 */ = {isa = PBXBuildFile; fileRef = 444C200586860178FD45B282 /* Flutter.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		CDAF47A0103998CC75A33751 /* App.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 09BA82D8C4CBAD29A5B5FC10 /* App.framework */; };
+		E2B53169256A85EB041F8FBE /* device_info_plus.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A9B697B51D607D1AD026C8D4 /* device_info_plus.framework */; };
+		FC841C37BDE2B59022360072 /* SwiftProtobuf.framework in Embed IZ16 */ = {isa = PBXBuildFile; fileRef = 71696D04009693354F524945 /* SwiftProtobuf.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		C53152FB0684DA1336FE24F5 /* Embed IZ16 */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				0D35DD34C1561EDDA5209033 /* App.framework in Embed IZ16 */,
+				B400727D81A72EB0F2E53F6E /* Flutter.framework in Embed IZ16 */,
+				357723A2A367E6911B0536F6 /* Protobuf.framework in Embed IZ16 */,
+				FC841C37BDE2B59022360072 /* SwiftProtobuf.framework in Embed IZ16 */,
+				58D3DD0055472E3DD4117D1F /* audioplayers_darwin.framework in Embed IZ16 */,
+				83D95975E7505485574A363B /* device_info_plus.framework in Embed IZ16 */,
+				6E1D199FF92E5A2ABCDA0905 /* path_provider_foundation.framework in Embed IZ16 */,
+				7A89C1C7BFC4F29D94A780F7 /* reactive_ble_mobile.framework in Embed IZ16 */,
+			);
+			name = "Embed IZ16";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		06A10CA5AEDE32AF78132D23 /* lab.html */ = {isa = PBXFileReference; includeInIndex = 1; path = lab.html; sourceTree = "<group>"; };
+		09BA82D8C4CBAD29A5B5FC10 /* App.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = App.framework; path = ../../sdk/ios/App.framework; sourceTree = "<group>"; };
+		19BE229BEF11DDEA9102F435 /* FullRing.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FullRing.swift; path = ../../sdk/ios/FullRing.swift; sourceTree = "<group>"; };
+		1F0735037A74E07CBCC0FDF5 /* permission_handler_apple.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = permission_handler_apple.framework; path = ../../sdk/ios/permission_handler_apple.framework; sourceTree = "<group>"; };
+		3CEE1E899BFCF1462B948F6F /* Protobuf.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Protobuf.framework; path = ../../sdk/ios/Protobuf.framework; sourceTree = "<group>"; };
+		4387244E49A37B9F59F72062 /* IZ16.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = IZ16.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		43B31C6276F71D80B290AC2E /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		444C200586860178FD45B282 /* Flutter.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Flutter.framework; path = ../../sdk/ios/Flutter.framework; sourceTree = "<group>"; };
+		6AF6C2E554DFBA77C9A16FDE /* audioplayers_darwin.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = audioplayers_darwin.framework; path = ../../sdk/ios/audioplayers_darwin.framework; sourceTree = "<group>"; };
+		71696D04009693354F524945 /* SwiftProtobuf.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftProtobuf.framework; path = ../../sdk/ios/SwiftProtobuf.framework; sourceTree = "<group>"; };
+		745D19B4301F1598017AF4FF /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		8E46EB550525313D15F197E2 /* FlutterPluginRegistrant.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = FlutterPluginRegistrant.framework; path = ../../sdk/ios/FlutterPluginRegistrant.framework; sourceTree = "<group>"; };
+		A9B697B51D607D1AD026C8D4 /* device_info_plus.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = device_info_plus.framework; path = ../../sdk/ios/device_info_plus.framework; sourceTree = "<group>"; };
+		B6641E38A1AD6580CCDE32DE /* Lab.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Lab.swift; sourceTree = "<group>"; };
+		C59BC3EC7D9CBCCDABCD9AFC /* reactive_ble_mobile.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = reactive_ble_mobile.framework; path = ../../sdk/ios/reactive_ble_mobile.framework; sourceTree = "<group>"; };
+		D5A6F7BFB15B410C6A6B993E /* path_provider_foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = path_provider_foundation.framework; path = ../../sdk/ios/path_provider_foundation.framework; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		E37E6FA9F281B017322AAC05 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				723A7115CBB2BDF3F9C9703C /* Foundation.framework in Frameworks */,
+				CDAF47A0103998CC75A33751 /* App.framework in Frameworks */,
+				558DC2F808FAE3BF9604887B /* Flutter.framework in Frameworks */,
+				93AEA0B6F39D803CB2C48CB4 /* FlutterPluginRegistrant.framework in Frameworks */,
+				3FE20781C2F80DD2F4DF1180 /* Protobuf.framework in Frameworks */,
+				6C5AD123C67362376D217977 /* SwiftProtobuf.framework in Frameworks */,
+				248463134118A318BC09571B /* audioplayers_darwin.framework in Frameworks */,
+				E2B53169256A85EB041F8FBE /* device_info_plus.framework in Frameworks */,
+				1782C54F4458C759200618A6 /* path_provider_foundation.framework in Frameworks */,
+				57EF039B014375EC627537B2 /* permission_handler_apple.framework in Frameworks */,
+				016E95AF50F5627E3681BC95 /* reactive_ble_mobile.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0B225EEFA228A746F144A0A5 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				43B31C6276F71D80B290AC2E /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		2E7A046A65E987ED4A0D9F58 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4387244E49A37B9F59F72062 /* IZ16.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		3D08991A582D2C625666EAB8 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				0B225EEFA228A746F144A0A5 /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		523A3DBE8C8934F5375F39D5 = {
+			isa = PBXGroup;
+			children = (
+				2E7A046A65E987ED4A0D9F58 /* Products */,
+				3D08991A582D2C625666EAB8 /* Frameworks */,
+				7E7D97756FB00EFC40139403 /* IZ16Kit */,
+			);
+			sourceTree = "<group>";
+		};
+		7E7D97756FB00EFC40139403 /* IZ16Kit */ = {
+			isa = PBXGroup;
+			children = (
+				09BA82D8C4CBAD29A5B5FC10 /* App.framework */,
+				444C200586860178FD45B282 /* Flutter.framework */,
+				8E46EB550525313D15F197E2 /* FlutterPluginRegistrant.framework */,
+				3CEE1E899BFCF1462B948F6F /* Protobuf.framework */,
+				71696D04009693354F524945 /* SwiftProtobuf.framework */,
+				6AF6C2E554DFBA77C9A16FDE /* audioplayers_darwin.framework */,
+				A9B697B51D607D1AD026C8D4 /* device_info_plus.framework */,
+				D5A6F7BFB15B410C6A6B993E /* path_provider_foundation.framework */,
+				1F0735037A74E07CBCC0FDF5 /* permission_handler_apple.framework */,
+				C59BC3EC7D9CBCCDABCD9AFC /* reactive_ble_mobile.framework */,
+				19BE229BEF11DDEA9102F435 /* FullRing.swift */,
+				B6641E38A1AD6580CCDE32DE /* Lab.swift */,
+				06A10CA5AEDE32AF78132D23 /* lab.html */,
+				745D19B4301F1598017AF4FF /* Info.plist */,
+			);
+			name = IZ16Kit;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		58BAE6DFDB14716A195A75E1 /* IZ16 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 187616DC13F9F07666FCA503 /* Build configuration list for PBXNativeTarget "IZ16" */;
+			buildPhases = (
+				1C9C39829C101C7328EB7784 /* Sources */,
+				E37E6FA9F281B017322AAC05 /* Frameworks */,
+				9502AB1487C78D2D844FADBA /* Resources */,
+				C53152FB0684DA1336FE24F5 /* Embed IZ16 */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = IZ16;
+			productName = IZ16;
+			productReference = 4387244E49A37B9F59F72062 /* IZ16.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		4BA0C1F7AC41AD6B329E29B4 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 58215A20FF459A171423AFC1 /* Build configuration list for PBXProject "IZ16" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 523A3DBE8C8934F5375F39D5;
+			minimizedProjectReferenceProxies = 0;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 2E7A046A65E987ED4A0D9F58 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				58BAE6DFDB14716A195A75E1 /* IZ16 */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		9502AB1487C78D2D844FADBA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A0A92E7A4996159BBCA68BCB /* lab.html in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1C9C39829C101C7328EB7784 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6630C3436B27FCDB963E85D9 /* FullRing.swift in Sources */,
+				9880B7889B073BD9B2DBAD61 /* Lab.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		2554CC17BE9FC1C96EF9E00A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		4F75B32CE133F852CFB44987 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/../../sdk/ios",
+				);
+				INFOPLIST_FILE = Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = ai.walnut.lab.ios;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		C22AFF6026CD0CB0460244CA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		D288E63A6A3095F147C0BAC5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/../../sdk/ios",
+				);
+				INFOPLIST_FILE = Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = ai.walnut.lab.ios;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		187616DC13F9F07666FCA503 /* Build configuration list for PBXNativeTarget "IZ16" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4F75B32CE133F852CFB44987 /* Release */,
+				D288E63A6A3095F147C0BAC5 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		58215A20FF459A171423AFC1 /* Build configuration list for PBXProject "IZ16" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2554CC17BE9FC1C96EF9E00A /* Debug */,
+				C22AFF6026CD0CB0460244CA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 4BA0C1F7AC41AD6B329E29B4 /* Project object */;
+}
