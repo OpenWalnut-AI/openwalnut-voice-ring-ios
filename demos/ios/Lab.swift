@@ -62,8 +62,19 @@ class Lab: UIViewController, WKScriptMessageHandler, WKNavigationDelegate {
 
     private let traceChecks = CommandLine.arguments.contains("--trace-checks")
     private var lastStage = ""
+    private var lastAudioState = ""
 
     func send(_ json: String) {
+        if traceChecks,
+           let event = try? JSONSerialization.jsonObject(with: Data(json.utf8)) as? [String: Any],
+           event["type"] as? String == "state",
+           let state = event["value"] as? [String: Any] {
+            let summary = "IZ16 audio recording=\(state["recording"] as? Bool == true) received=\(state["hasAudio"] as? Bool == true) playing=\(state["playing"] is String)"
+            if summary != lastAudioState {
+                print(summary)
+                lastAudioState = summary
+            }
+        }
         // Trace transitions only. Never print identifiers, readings or raw messages.
         if traceChecks,
            let event = try? JSONSerialization.jsonObject(with: Data(json.utf8)) as? [String: Any],
