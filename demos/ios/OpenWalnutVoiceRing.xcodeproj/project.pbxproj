@@ -8,46 +8,46 @@
 
 /* Begin PBXBuildFile section */
 		016E95AF50F5627E3681BC95 /* reactive_ble_mobile.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C59BC3EC7D9CBCCDABCD9AFC /* reactive_ble_mobile.framework */; };
-		0D35DD34C1561EDDA5209033 /* App.framework in Embed IZ16 */ = {isa = PBXBuildFile; fileRef = 09BA82D8C4CBAD29A5B5FC10 /* App.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		0D35DD34C1561EDDA5209033 /* App.framework in Embed OpenWalnutVoiceRing */ = {isa = PBXBuildFile; fileRef = 09BA82D8C4CBAD29A5B5FC10 /* App.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		1782C54F4458C759200618A6 /* path_provider_foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D5A6F7BFB15B410C6A6B993E /* path_provider_foundation.framework */; };
 		248463134118A318BC09571B /* audioplayers_darwin.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6AF6C2E554DFBA77C9A16FDE /* audioplayers_darwin.framework */; };
-		357723A2A367E6911B0536F6 /* Protobuf.framework in Embed IZ16 */ = {isa = PBXBuildFile; fileRef = 3CEE1E899BFCF1462B948F6F /* Protobuf.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		357723A2A367E6911B0536F6 /* Protobuf.framework in Embed OpenWalnutVoiceRing */ = {isa = PBXBuildFile; fileRef = 3CEE1E899BFCF1462B948F6F /* Protobuf.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		3FE20781C2F80DD2F4DF1180 /* Protobuf.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3CEE1E899BFCF1462B948F6F /* Protobuf.framework */; };
 		558DC2F808FAE3BF9604887B /* Flutter.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 444C200586860178FD45B282 /* Flutter.framework */; };
 		57EF039B014375EC627537B2 /* permission_handler_apple.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1F0735037A74E07CBCC0FDF5 /* permission_handler_apple.framework */; };
-		58D3DD0055472E3DD4117D1F /* audioplayers_darwin.framework in Embed IZ16 */ = {isa = PBXBuildFile; fileRef = 6AF6C2E554DFBA77C9A16FDE /* audioplayers_darwin.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		58D3DD0055472E3DD4117D1F /* audioplayers_darwin.framework in Embed OpenWalnutVoiceRing */ = {isa = PBXBuildFile; fileRef = 6AF6C2E554DFBA77C9A16FDE /* audioplayers_darwin.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		6630C3436B27FCDB963E85D9 /* FullRing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19BE229BEF11DDEA9102F435 /* FullRing.swift */; };
 		6C5AD123C67362376D217977 /* SwiftProtobuf.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 71696D04009693354F524945 /* SwiftProtobuf.framework */; };
-		6E1D199FF92E5A2ABCDA0905 /* path_provider_foundation.framework in Embed IZ16 */ = {isa = PBXBuildFile; fileRef = D5A6F7BFB15B410C6A6B993E /* path_provider_foundation.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		6E1D199FF92E5A2ABCDA0905 /* path_provider_foundation.framework in Embed OpenWalnutVoiceRing */ = {isa = PBXBuildFile; fileRef = D5A6F7BFB15B410C6A6B993E /* path_provider_foundation.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		723A7115CBB2BDF3F9C9703C /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 43B31C6276F71D80B290AC2E /* Foundation.framework */; };
-		7A89C1C7BFC4F29D94A780F7 /* reactive_ble_mobile.framework in Embed IZ16 */ = {isa = PBXBuildFile; fileRef = C59BC3EC7D9CBCCDABCD9AFC /* reactive_ble_mobile.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		83D95975E7505485574A363B /* device_info_plus.framework in Embed IZ16 */ = {isa = PBXBuildFile; fileRef = A9B697B51D607D1AD026C8D4 /* device_info_plus.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		7A89C1C7BFC4F29D94A780F7 /* reactive_ble_mobile.framework in Embed OpenWalnutVoiceRing */ = {isa = PBXBuildFile; fileRef = C59BC3EC7D9CBCCDABCD9AFC /* reactive_ble_mobile.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		83D95975E7505485574A363B /* device_info_plus.framework in Embed OpenWalnutVoiceRing */ = {isa = PBXBuildFile; fileRef = A9B697B51D607D1AD026C8D4 /* device_info_plus.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		93AEA0B6F39D803CB2C48CB4 /* FlutterPluginRegistrant.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8E46EB550525313D15F197E2 /* FlutterPluginRegistrant.framework */; };
 		9880B7889B073BD9B2DBAD61 /* Lab.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6641E38A1AD6580CCDE32DE /* Lab.swift */; };
 		A0A92E7A4996159BBCA68BCB /* lab.html in Resources */ = {isa = PBXBuildFile; fileRef = 06A10CA5AEDE32AF78132D23 /* lab.html */; };
-		B400727D81A72EB0F2E53F6E /* Flutter.framework in Embed IZ16 */ = {isa = PBXBuildFile; fileRef = 444C200586860178FD45B282 /* Flutter.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		B400727D81A72EB0F2E53F6E /* Flutter.framework in Embed OpenWalnutVoiceRing */ = {isa = PBXBuildFile; fileRef = 444C200586860178FD45B282 /* Flutter.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		CDAF47A0103998CC75A33751 /* App.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 09BA82D8C4CBAD29A5B5FC10 /* App.framework */; };
 		E2B53169256A85EB041F8FBE /* device_info_plus.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A9B697B51D607D1AD026C8D4 /* device_info_plus.framework */; };
-		FC841C37BDE2B59022360072 /* SwiftProtobuf.framework in Embed IZ16 */ = {isa = PBXBuildFile; fileRef = 71696D04009693354F524945 /* SwiftProtobuf.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		FC841C37BDE2B59022360072 /* SwiftProtobuf.framework in Embed OpenWalnutVoiceRing */ = {isa = PBXBuildFile; fileRef = 71696D04009693354F524945 /* SwiftProtobuf.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 /* End PBXBuildFile section */
 
 /* Begin PBXCopyFilesBuildPhase section */
-		C53152FB0684DA1336FE24F5 /* Embed IZ16 */ = {
+		C53152FB0684DA1336FE24F5 /* Embed OpenWalnutVoiceRing */ = {
 			isa = PBXCopyFilesBuildPhase;
 			buildActionMask = 2147483647;
 			dstPath = "";
 			dstSubfolderSpec = 10;
 			files = (
-				0D35DD34C1561EDDA5209033 /* App.framework in Embed IZ16 */,
-				B400727D81A72EB0F2E53F6E /* Flutter.framework in Embed IZ16 */,
-				357723A2A367E6911B0536F6 /* Protobuf.framework in Embed IZ16 */,
-				FC841C37BDE2B59022360072 /* SwiftProtobuf.framework in Embed IZ16 */,
-				58D3DD0055472E3DD4117D1F /* audioplayers_darwin.framework in Embed IZ16 */,
-				83D95975E7505485574A363B /* device_info_plus.framework in Embed IZ16 */,
-				6E1D199FF92E5A2ABCDA0905 /* path_provider_foundation.framework in Embed IZ16 */,
-				7A89C1C7BFC4F29D94A780F7 /* reactive_ble_mobile.framework in Embed IZ16 */,
+				0D35DD34C1561EDDA5209033 /* App.framework in Embed OpenWalnutVoiceRing */,
+				B400727D81A72EB0F2E53F6E /* Flutter.framework in Embed OpenWalnutVoiceRing */,
+				357723A2A367E6911B0536F6 /* Protobuf.framework in Embed OpenWalnutVoiceRing */,
+				FC841C37BDE2B59022360072 /* SwiftProtobuf.framework in Embed OpenWalnutVoiceRing */,
+				58D3DD0055472E3DD4117D1F /* audioplayers_darwin.framework in Embed OpenWalnutVoiceRing */,
+				83D95975E7505485574A363B /* device_info_plus.framework in Embed OpenWalnutVoiceRing */,
+				6E1D199FF92E5A2ABCDA0905 /* path_provider_foundation.framework in Embed OpenWalnutVoiceRing */,
+				7A89C1C7BFC4F29D94A780F7 /* reactive_ble_mobile.framework in Embed OpenWalnutVoiceRing */,
 			);
-			name = "Embed IZ16";
+			name = "Embed OpenWalnutVoiceRing";
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXCopyFilesBuildPhase section */
@@ -58,7 +58,7 @@
 		19BE229BEF11DDEA9102F435 /* FullRing.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FullRing.swift; path = ../../sdk/ios/FullRing.swift; sourceTree = "<group>"; };
 		1F0735037A74E07CBCC0FDF5 /* permission_handler_apple.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = permission_handler_apple.framework; path = ../../sdk/ios/permission_handler_apple.framework; sourceTree = "<group>"; };
 		3CEE1E899BFCF1462B948F6F /* Protobuf.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Protobuf.framework; path = ../../sdk/ios/Protobuf.framework; sourceTree = "<group>"; };
-		4387244E49A37B9F59F72062 /* IZ16.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = IZ16.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4387244E49A37B9F59F72062 /* OpenWalnutVoiceRing.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = OpenWalnutVoiceRing.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		43B31C6276F71D80B290AC2E /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
 		444C200586860178FD45B282 /* Flutter.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Flutter.framework; path = ../../sdk/ios/Flutter.framework; sourceTree = "<group>"; };
 		6AF6C2E554DFBA77C9A16FDE /* audioplayers_darwin.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = audioplayers_darwin.framework; path = ../../sdk/ios/audioplayers_darwin.framework; sourceTree = "<group>"; };
@@ -104,7 +104,7 @@
 		2E7A046A65E987ED4A0D9F58 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				4387244E49A37B9F59F72062 /* IZ16.app */,
+				4387244E49A37B9F59F72062 /* OpenWalnutVoiceRing.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -122,11 +122,11 @@
 			children = (
 				2E7A046A65E987ED4A0D9F58 /* Products */,
 				3D08991A582D2C625666EAB8 /* Frameworks */,
-				7E7D97756FB00EFC40139403 /* IZ16Kit */,
+				7E7D97756FB00EFC40139403 /* OpenWalnutVoiceRingKit */,
 			);
 			sourceTree = "<group>";
 		};
-		7E7D97756FB00EFC40139403 /* IZ16Kit */ = {
+		7E7D97756FB00EFC40139403 /* OpenWalnutVoiceRingKit */ = {
 			isa = PBXGroup;
 			children = (
 				09BA82D8C4CBAD29A5B5FC10 /* App.framework */,
@@ -144,28 +144,28 @@
 				06A10CA5AEDE32AF78132D23 /* lab.html */,
 				745D19B4301F1598017AF4FF /* Info.plist */,
 			);
-			name = IZ16Kit;
+			name = OpenWalnutVoiceRingKit;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		58BAE6DFDB14716A195A75E1 /* IZ16 */ = {
+		58BAE6DFDB14716A195A75E1 /* OpenWalnutVoiceRing */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 187616DC13F9F07666FCA503 /* Build configuration list for PBXNativeTarget "IZ16" */;
+			buildConfigurationList = 187616DC13F9F07666FCA503 /* Build configuration list for PBXNativeTarget "OpenWalnutVoiceRing" */;
 			buildPhases = (
 				1C9C39829C101C7328EB7784 /* Sources */,
 				E37E6FA9F281B017322AAC05 /* Frameworks */,
 				9502AB1487C78D2D844FADBA /* Resources */,
-				C53152FB0684DA1336FE24F5 /* Embed IZ16 */,
+				C53152FB0684DA1336FE24F5 /* Embed OpenWalnutVoiceRing */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
-			name = IZ16;
-			productName = IZ16;
-			productReference = 4387244E49A37B9F59F72062 /* IZ16.app */;
+			name = OpenWalnutVoiceRing;
+			productName = OpenWalnutVoiceRing;
+			productReference = 4387244E49A37B9F59F72062 /* OpenWalnutVoiceRing.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -177,7 +177,7 @@
 				LastSwiftUpdateCheck = 1600;
 				LastUpgradeCheck = 1600;
 			};
-			buildConfigurationList = 58215A20FF459A171423AFC1 /* Build configuration list for PBXProject "IZ16" */;
+			buildConfigurationList = 58215A20FF459A171423AFC1 /* Build configuration list for PBXProject "OpenWalnutVoiceRing" */;
 			compatibilityVersion = "Xcode 3.2";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
@@ -192,7 +192,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				58BAE6DFDB14716A195A75E1 /* IZ16 */,
+				58BAE6DFDB14716A195A75E1 /* OpenWalnutVoiceRing */,
 			);
 		};
 /* End PBXProject section */
@@ -392,7 +392,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		187616DC13F9F07666FCA503 /* Build configuration list for PBXNativeTarget "IZ16" */ = {
+		187616DC13F9F07666FCA503 /* Build configuration list for PBXNativeTarget "OpenWalnutVoiceRing" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				4F75B32CE133F852CFB44987 /* Release */,
@@ -401,7 +401,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		58215A20FF459A171423AFC1 /* Build configuration list for PBXProject "IZ16" */ = {
+		58215A20FF459A171423AFC1 /* Build configuration list for PBXProject "OpenWalnutVoiceRing" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				2554CC17BE9FC1C96EF9E00A /* Debug */,

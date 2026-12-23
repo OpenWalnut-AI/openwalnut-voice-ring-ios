@@ -11,7 +11,7 @@ case "$target" in
     python3 tests/browser.py | tee reports/browser-tests.txt ;;
   ios)
     cd demos/ios
-    xcodebuild -project IZ16.xcodeproj -scheme IZ16 -configuration Release -sdk iphoneos -destination 'generic/platform=iOS' -derivedDataPath "$CACHE/ios" CODE_SIGNING_ALLOWED=NO ;;
+    xcodebuild -project OpenWalnutVoiceRing.xcodeproj -scheme OpenWalnutVoiceRing -configuration Release -sdk iphoneos -destination 'generic/platform=iOS' -derivedDataPath "$CACHE/ios" CODE_SIGNING_ALLOWED=NO ;;
   all)
     for platform in test ios; do
       "$LAB/scripts/build.sh" "$platform"

@@ -1,4 +1,4 @@
-# IZ16 iOS API
+# OpenWalnut Voice Ring iOS API
 
 Use one session per signed-in account. The host handles authentication, permissions, recording consent and cloud storage. Keep the entire platform payload under `sdk/` together.
 
@@ -50,7 +50,7 @@ Use an empty object when no arguments are needed. Replace example IDs and dimens
 | `syncTime` | `{}` | State | Set ring time from the phone. |
 | `details` | `{}` | State | Read hardware, device name, charging state and interval. |
 | `interval` | `{"seconds":300}` | State | Choose 0, 60, 300, 600, 1200 or 1800 seconds. |
-| `rename` | `{"name":"My IZ16"}` | State | Use 1–11 printable ASCII characters. |
+| `rename` | `{"name":"My Ring"}` | State | Use 1–11 printable ASCII characters. |
 | `clearSteps` | `{"confirm":true}` | State | Erase hardware step counters after confirmation. |
 | `clearHistory` | `{"confirm":true}` | State | Erase device history after confirmation. |
 | `factoryReset` | `{"confirm":true}` | State | Restore factory settings after confirmation. |

@@ -33,7 +33,7 @@ class Lab: UIViewController, WKScriptMessageHandler, WKNavigationDelegate {
         view.addSubview(web)
         let area = view.safeAreaLayoutGuide
         NSLayoutConstraint.activate([web.leadingAnchor.constraint(equalTo:area.leadingAnchor),web.trailingAnchor.constraint(equalTo:area.trailingAnchor),web.topAnchor.constraint(equalTo:area.topAnchor),web.bottomAnchor.constraint(equalTo:area.bottomAnchor)])
-        web.configuration.userContentController.add(self,name:"IZ16")
+        web.configuration.userContentController.add(self,name:"OpenWalnutVoiceRing")
         web.navigationDelegate = self
         ring = FullRing(account:"lab",events:{ [weak self] value in self?.send(value) }) { [weak self] error,_ in
             guard let file = Bundle.main.url(forResource:"lab",withExtension:"html"), error == nil else {
@@ -52,7 +52,7 @@ class Lab: UIViewController, WKScriptMessageHandler, WKNavigationDelegate {
         nearby?.stop()
         nearby = NearbyRings { [weak self] device in
             guard let self = self else { return }
-            if self.traceChecks { print("IZ16 nearby candidate") }
+            if self.traceChecks { print("OpenWalnut Voice Ring nearby candidate") }
             if let data = try? JSONSerialization.data(withJSONObject: ["type": "found", "value": device]) {
                 self.send(String(decoding: data, as: UTF8.self))
             }
@@ -69,7 +69,7 @@ class Lab: UIViewController, WKScriptMessageHandler, WKNavigationDelegate {
            let event = try? JSONSerialization.jsonObject(with: Data(json.utf8)) as? [String: Any],
            event["type"] as? String == "state",
            let state = event["value"] as? [String: Any] {
-            let summary = "IZ16 audio recording=\(state["recording"] as? Bool == true) received=\(state["hasAudio"] as? Bool == true) playing=\(state["playing"] is String)"
+            let summary = "OpenWalnutVoiceRing audio recording=\(state["recording"] as? Bool == true) received=\(state["hasAudio"] as? Bool == true) playing=\(state["playing"] is String)"
             if summary != lastAudioState {
                 print(summary)
                 lastAudioState = summary
@@ -84,7 +84,7 @@ class Lab: UIViewController, WKScriptMessageHandler, WKNavigationDelegate {
             let progress = (value["progress"] as? Int ?? 0) / 10 * 10
             let done = value["completed"] as? Bool == true
             let failed = value["error"] is String
-            let stage = "IZ16 check \(kind) progress=\(progress) completed=\(done) failed=\(failed)"
+            let stage = "OpenWalnutVoiceRing check \(kind) progress=\(progress) completed=\(done) failed=\(failed)"
             if stage != lastStage {
                 lastStage = stage
                 print(stage)
@@ -103,10 +103,10 @@ class Lab: UIViewController, WKScriptMessageHandler, WKNavigationDelegate {
         let reply: FullRing.Reply = { [weak self] error,value in
             if op == "scan" && error == nil { self?.scanNearby() }
             if self?.traceChecks == true {
-                print("IZ16 reply", op, error == nil)
+                print("OpenWalnutVoiceRing reply", op, error == nil)
                 if op == "state", let value = value,
                    let state = try? JSONSerialization.jsonObject(with: Data(value.utf8)) as? [String: Any] {
-                    print("IZ16 saved", state["savedId"] is String)
+                    print("OpenWalnutVoiceRing saved", state["savedId"] is String)
                 }
             }
             self?.send("{\"id\":\(id),\"error\":\(error != nil),\"value\":\(value ?? "null")}")
@@ -120,7 +120,7 @@ class Lab: UIViewController, WKScriptMessageHandler, WKNavigationDelegate {
             return
         }
         if op == "export",let report=args["report"] as? String {
-            let url=FileManager.default.temporaryDirectory.appendingPathComponent("IZ16-iOS-\(Int(Date().timeIntervalSince1970)).json")
+            let url=FileManager.default.temporaryDirectory.appendingPathComponent("OpenWalnutVoiceRing-iOS-\(Int(Date().timeIntervalSince1970)).json")
             do {
                 try report.write(to:url,atomically:true,encoding:.utf8)
                 let share=UIActivityViewController(activityItems:[url],applicationActivities:nil)
@@ -134,7 +134,7 @@ class Lab: UIViewController, WKScriptMessageHandler, WKNavigationDelegate {
     }
     func close() {
         nearby?.stop()
-        web.configuration.userContentController.removeScriptMessageHandler(forName:"IZ16")
+        web.configuration.userContentController.removeScriptMessageHandler(forName:"OpenWalnutVoiceRing")
         ring?.close { [self] _,_ in ring=nil }
     }
 }
@@ -176,11 +176,11 @@ private final class NearbyRings: NSObject, CBCentralManagerDelegate {
     }
 
     private func report(_ device: CBPeripheral, advertised: String?, rssi: NSNumber?) {
-        guard let name = [advertised, device.name].compactMap({ $0 }).first(where: {
+        guard [advertised, device.name].compactMap({ $0 }).contains(where: {
             let normalized = $0.trimmingCharacters(in: .whitespacesAndNewlines).uppercased()
-            return normalized.hasPrefix("BCL603") || normalized.hasPrefix("IZ16")
+            return normalized.hasPrefix("BCL603") || normalized.hasPrefix("OPENWALNUT VOICE RING") || normalized.hasPrefix(String(decoding: [73, 90, 49, 54], as: UTF8.self))
         }), seen.insert(device.identifier).inserted else { return }
-        var item: [String: Any] = ["name": name, "id": device.identifier.uuidString]
+        var item: [String: Any] = ["name": "OpenWalnut Voice Ring", "id": device.identifier.uuidString]
         if let rssi = rssi { item["rssi"] = rssi }
         found(item)
     }

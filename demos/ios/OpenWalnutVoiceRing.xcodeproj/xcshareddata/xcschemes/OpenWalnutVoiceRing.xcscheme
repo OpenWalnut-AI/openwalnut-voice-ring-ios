@@ -15,9 +15,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "58BAE6DFDB14716A195A75E1"
-               BuildableName = "IZ16.app"
-               BlueprintName = "IZ16"
-               ReferencedContainer = "container:IZ16.xcodeproj">
+               BuildableName = "OpenWalnutVoiceRing.app"
+               BlueprintName = "OpenWalnutVoiceRing"
+               ReferencedContainer = "container:OpenWalnutVoiceRing.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -31,9 +31,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "58BAE6DFDB14716A195A75E1"
-            BuildableName = "IZ16.app"
-            BlueprintName = "IZ16"
-            ReferencedContainer = "container:IZ16.xcodeproj">
+            BuildableName = "OpenWalnutVoiceRing.app"
+            BlueprintName = "OpenWalnutVoiceRing"
+            ReferencedContainer = "container:OpenWalnutVoiceRing.xcodeproj">
          </BuildableReference>
       </MacroExpansion>
       <Testables>
@@ -54,9 +54,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "58BAE6DFDB14716A195A75E1"
-            BuildableName = "IZ16.app"
-            BlueprintName = "IZ16"
-            ReferencedContainer = "container:IZ16.xcodeproj">
+            BuildableName = "OpenWalnutVoiceRing.app"
+            BlueprintName = "OpenWalnutVoiceRing"
+            ReferencedContainer = "container:OpenWalnutVoiceRing.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </LaunchAction>
@@ -71,9 +71,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "58BAE6DFDB14716A195A75E1"
-            BuildableName = "IZ16.app"
-            BlueprintName = "IZ16"
-            ReferencedContainer = "container:IZ16.xcodeproj">
+            BuildableName = "OpenWalnutVoiceRing.app"
+            BlueprintName = "OpenWalnutVoiceRing"
+            ReferencedContainer = "container:OpenWalnutVoiceRing.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </ProfileAction>

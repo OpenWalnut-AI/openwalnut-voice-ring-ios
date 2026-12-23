@@ -1,8 +1,8 @@
 <!doctype html><html lang="en"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline';style-src 'unsafe-inline'">
-<title>IZ16 Lab</title>
+<title>OpenWalnut Voice Ring</title>
 <style>
-*{box-sizing:border-box}body{margin:auto;max-width:630px;padding:20px 16px 48px;background:#f1f4f7;color:#172535;font:15px -apple-system,BlinkMacSystemFont,sans-serif}header,article,.line{display:flex;align-items:center;justify-content:space-between;gap:8px}h1{font-size:24px;margin:8px 0 18px;letter-spacing:-1px}small,p{color:#607185;line-height:1.6}small{font-size:12px}b{font-size:17px}section{background:white;padding:18px;border-radius:20px;margin-bottom:14px}button{font:inherit;font-weight:600;border:0;border-radius:12px;padding:12px 14px;background:#ecf1f5;color:#213c55;min-height:44px}button:disabled{opacity:.45}button:active{transform:scale(.97)}.main{background:#007667;color:#fff;flex:1}#hero{background:linear-gradient(125deg,#112e38,#0c514e);color:white}#hero small{color:#a6d6ce}#state{font-size:23px;margin:6px 0}#hero .line{margin-top:14px}#hero button{background:#ffffff24;color:white;flex:1}#icon{border:8px solid #99ebd2;border-radius:50%;width:58px;height:58px;transform:rotate(-32deg) scaleX(.73);box-shadow:inset 3px 1px #609d99,4px 2px #609d99}label{display:block;margin:14px 0}input{accent-color:#007667}article{border-top:1px solid #edf1f4;padding:11px 0;font-size:14px}em{font-style:normal;color:#667689}.passed{color:#007667}.failed{color:#bc3034}.running{color:#116bb3}#bar{height:6px;background:#e4ecef;border-radius:6px;margin:16px 0}#fill{height:100%;background:#00977e;border-radius:6px}#notice{overflow-wrap:anywhere;font-size:14px}#actions,#devices{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}#discovery:not(:empty){margin-top:12px;font-size:14px;line-height:1.5}#hero #saved{width:100%;margin-top:12px;background:#fff;color:#07534d}#devices button{overflow-wrap:anywhere}#live{overflow-wrap:anywhere}summary{font-weight:600}#export{background:#e1f3ee;color:#066e5e}strong{color:#007667}p{margin:10px 0}
+*{box-sizing:border-box}body{margin:auto;max-width:630px;padding:20px 16px 48px;background:#f1f4f7;color:#172535;font:15px -apple-system,BlinkMacSystemFont,sans-serif}header,article,.line{display:flex;align-items:center;justify-content:space-between;gap:8px}h1{font-size:24px;margin:8px 0 18px;letter-spacing:-0.5px}small,p{color:#607185;line-height:1.6}small{font-size:12px}b{font-size:17px}section{background:white;padding:18px;border-radius:20px;margin-bottom:14px}button{font:inherit;font-weight:600;border:0;border-radius:12px;padding:12px 14px;background:#ecf1f5;color:#213c55;min-height:44px}button:disabled{opacity:.45}button:active{transform:scale(.97)}.main{background:#007667;color:#fff;flex:1}#hero{background:linear-gradient(125deg,#112e38,#0c514e);color:white}#hero small{color:#a6d6ce}#state{font-size:23px;margin:6px 0}#hero .line{margin-top:14px}#hero button{background:#ffffff24;color:white;flex:1}#icon{border:8px solid #99ebd2;border-radius:50%;width:58px;height:58px;transform:rotate(-32deg) scaleX(.73);box-shadow:inset 3px 1px #609d99,4px 2px #609d99}label{display:block;margin:14px 0}input{accent-color:#007667}article{border-top:1px solid #edf1f4;padding:11px 0;font-size:14px}em{font-style:normal;color:#667689}.passed{color:#007667}.failed{color:#bc3034}.running{color:#116bb3}#bar{height:6px;background:#e4ecef;border-radius:6px;margin:16px 0}#fill{height:100%;background:#00977e;border-radius:6px}#notice{overflow-wrap:anywhere;font-size:14px}#actions,#devices{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}#discovery:not(:empty){margin-top:12px;font-size:14px;line-height:1.5}#hero #saved{width:100%;margin-top:12px;background:#fff;color:#07534d}#devices button{overflow-wrap:anywhere}#live{overflow-wrap:anywhere}summary{font-weight:600}#export{background:#e1f3ee;color:#066e5e}strong{color:#007667}p{margin:10px 0}
 #results article{display:grid;grid-template-columns:minmax(5em,auto) minmax(0,1fr) auto;gap:4px 10px;align-items:center}
 #results em{grid-area:1/3;text-align:right;font-size:13px}
 #results em:not(.passed){grid-column:2/4;overflow-wrap:anywhere}
@@ -12,13 +12,13 @@
 #voice:not(:empty){background:#e5f7f0;color:#07534d;padding:12px;border-radius:12px;font-weight:600;font-size:14px}
 #recover{width:100%}#recoveryNote{margin-bottom:0;color:#07534d}
 #language{font:inherit;font-size:14px;font-weight:600;color:#07534d;border:1px solid #c9dfda;background:white;border-radius:12px;min-height:44px;padding:0 8px}
-body>header{flex-wrap:wrap;margin-bottom:10px}h1{white-space:nowrap}#host{flex:1;min-width:64px}
+body>header{flex-wrap:wrap;margin-bottom:10px}h1{flex-basis:100%;white-space:normal}#host{flex:1;min-width:64px}
 #hero .line{flex-wrap:wrap}#hero .line button{flex:1 0 auto;padding-inline:10px}
 #actions{grid-template-columns:repeat(2,minmax(0,1fr))}button,article,#state,#info{overflow-wrap:anywhere}
 #results article{grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto}
 @media(max-width:380px){#hero .line button:first-child{flex-basis:100%}#results article{grid-template-columns:minmax(0,1fr) auto}#results em,#results em:not(.passed){grid-area:1/2}#results .reading{grid-area:2/1/3/3;text-align:left}#results small{grid-row:auto}}
 </style>
-<header><h1>IZ16 <strong>Lab</strong></h1><small id="host"></small><select id="language" aria-label="Language"><option value="en" lang="en">English</option><option value="zh" lang="zh">中文</option></select></header>
+<header><h1>OpenWalnut <strong>Voice Ring</strong></h1><small id="host"></small><select id="language" aria-label="Language"><option value="en" lang="en">English</option><option value="zh" lang="zh">中文</option></select></header>
 <section id="hero"><header><div><small data-zh="设备连接">Device connection</small><div id="state" data-zh="等待连接">Not connected</div><small id="info" data-zh="请将戒指放在手机附近">Keep the ring near your phone.</small></div><div id="icon"></div></header>
 <div class="line"><button id="scan" data-zh="扫描设备">Scan</button><button id="reconnect" data-zh="重连">Reconnect</button><button id="disconnect" data-zh="断开">Disconnect</button></div><div id="discovery" role="status" aria-live="polite"></div><button id="saved" hidden></button><div id="devices"></div></section>
 <section id="recovery"><b data-zh="录音恢复">Recording recovery</b>
@@ -88,7 +88,7 @@ body>header{flex-wrap:wrap;margin-bottom:10px}h1{white-space:nowrap}#host{flex:1
       const parts=[];
       if(d.hardware)parts.push('硬件 '+d.hardware);
       if(Number.isFinite(d.interval))parts.push(d.interval===0?'定时测量关闭':'测量间隔 '+d.interval+' 秒');
-      return show(d.name||'IZ16',parts.join(' · '));
+      return show(d.name||'OpenWalnut Voice Ring',parts.join(' · '));
     }],
     ['历史同步','history',async () => {
       const history=valid(await call('syncHistory'),Array.isArray);
@@ -252,7 +252,7 @@ if(typeof module!=='undefined')module.exports=suite;
   ["正在停止并保存…", "Stopping and saving…"],
   ["麦克风仍在录音，请再次停止", "Still recording. Tap Stop again."],
   ["点此连接", "Tap to connect"],
-  ["IZ16 已连接", "IZ16 connected"],
+  ["OpenWalnut Voice Ring 已连接", "OpenWalnut Voice Ring connected"],
   ["已保存 · 未连接", "Saved · Disconnected"],
   ["电量", "Battery"],
   ["充电中", "Charging"],
@@ -264,7 +264,7 @@ if(typeof module!=='undefined')module.exports=suite;
   ["台设备，请点下方设备连接。", "· Tap a device to connect."],
   ["扫描失败，请检查蓝牙权限后重试。", "Scan failed. Check Bluetooth permissions and try again."],
   ["未发现其他戒指。点击已保存的戒指即可重连。", "No other rings found. Tap your saved ring to reconnect."],
-  ["未发现 IZ16。请唤醒戒指并靠近手机，断开其他应用或手机的连接后重试。已添加过可直接点重连。", "No IZ16 found. Wake the ring, move it closer and disconnect it from other apps or phones. For a saved ring, tap Reconnect."],
+  ["未发现 OpenWalnut Voice Ring。请唤醒戒指并靠近手机，断开其他应用或手机的连接后重试。已添加过可直接点重连。", "No OpenWalnut Voice Ring found. Wake the ring, move it closer and disconnect it from other apps or phones. For a saved ring, tap Reconnect."],
   ["触摸", "Touch"],
   ["捏合", "Pinch"],
   ["俯仰", "Pitch"],
@@ -312,7 +312,7 @@ if(typeof module!=='undefined')module.exports=suite;
   ["正在检测", "Testing"],
   ["收尾", "Finishing"],
   ["正在停止，等待当前请求结束…", "Stopping after the current request…"],
-  ["正在扫描附近的 IZ16，最长 15 秒…", "Scanning for IZ16 rings for up to 15 seconds…"],
+  ["正在扫描附近的 OpenWalnut Voice Ring，最长 15 秒…", "Scanning for OpenWalnut Voice Ring devices for up to 15 seconds…"],
   ["无法开始扫描，请检查蓝牙后重试。", "Could not scan. Check Bluetooth and try again."],
   ["已断开", "Disconnected"],
   ["已打开系统导出，请选择保存位置或分享对象", "Choose where to save or share the report."],
@@ -408,9 +408,9 @@ function call(op,args={}){
     const timer=setTimeout(()=>{requests.delete(id);reject(Error('TIMEOUT'))},op==='syncHistory'||op==='sleep'?95000:45000);
     requests.set(id,(error,data)=>{clearTimeout(timer);error?reject(Error('SDK_ERROR')):resolve(data)});
     const raw=JSON.stringify({id,op,args});
-    if(window.IZ16)window.IZ16.postMessage(raw);
+    if(window.OpenWalnutVoiceRing)window.OpenWalnutVoiceRing.postMessage(raw);
     else if(window.ReactNativeWebView)window.ReactNativeWebView.postMessage(raw);
-    else window.webkit.messageHandlers.IZ16.postMessage(raw);
+    else window.webkit.messageHandlers.OpenWalnutVoiceRing.postMessage(raw);
   });
 }
 function event(type,accept,ms){
@@ -522,9 +522,9 @@ function status(s){
   connected=s.connected;
   savedId=s.savedId||null;
   $('saved').hidden=connected||!savedId;
-  setLabel($('saved'),savedId?'已保存 · IZ16 · '+savedId.slice(-4)+' · 点此连接':'');
+  setLabel($('saved'),savedId?'已保存 · OpenWalnut Voice Ring · '+savedId.slice(-4)+' · 点此连接':'');
 
-  setLabel($('state'),connected?'IZ16 已连接':s.savedId?'已保存 · 未连接':'等待连接');
+  setLabel($('state'),connected?'OpenWalnut Voice Ring 已连接':s.savedId?'已保存 · 未连接':'等待连接');
   setLabel($('info'),connected?'电量 '+(s.battery>100?'充电中':(s.battery??'—')+'%')+' · 固件 '+(s.firmware||'—'):'请将戒指放在手机附近');
   if(connected){scanning=false;discovery('');clearDevices()}
   if(!connected){lastCheck=null;waiter?.done(null,'DISCONNECTED');liveMode=null;}
@@ -540,7 +540,7 @@ window.receive=m=>{
     if(connected||busy&&!scanning||devices.has(v.id))return;
     if(savedId===v.id){discovery('发现已保存的戒指，请点下方设备连接。');return}
     const b=document.createElement('button');
-    const deviceName=document.createTextNode(v.name||'IZ16');
+    const deviceName=document.createTextNode(v.name||'OpenWalnut Voice Ring');
     const signal=document.createElement('span');
     b.append(deviceName,signal);
     setLabel(signal,(v.rssi==null?' · 系统已连接':' · '+v.rssi+' dBm')+' · '+v.id.slice(-4));
@@ -554,7 +554,7 @@ window.receive=m=>{
   }
   if(type==='scanStopped'&&scanning){
     scanning=false;
-    if(!devices.size)discovery(savedId?'未发现其他戒指。点击已保存的戒指即可重连。':'未发现 IZ16。请唤醒戒指并靠近手机，断开其他应用或手机的连接后重试。已添加过可直接点重连。');
+    if(!devices.size)discovery(savedId?'未发现其他戒指。点击已保存的戒指即可重连。':'未发现 OpenWalnut Voice Ring。请唤醒戒指并靠近手机，断开其他应用或手机的连接后重试。已添加过可直接点重连。');
   }
   if(type==='touch')setLabel($('live'),'触摸 · '+v.label);
   if(type==='pinch')setLabel($('live'),'捏合 · '+v.kind);
@@ -666,7 +666,7 @@ $('scan').onclick=()=>action(async()=>{
   clearDevices();
   if(!await prepareDiscovery())return;
   scanning=true;
-  discovery('正在扫描附近的 IZ16，最长 15 秒…');
+  discovery('正在扫描附近的 OpenWalnut Voice Ring，最长 15 秒…');
   try{await call('scan')}
   catch{scanning=false;discovery('无法开始扫描，请检查蓝牙后重试。')}
 });
