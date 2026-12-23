@@ -178,7 +178,11 @@ private final class NearbyRings: NSObject, CBCentralManagerDelegate {
     private func report(_ device: CBPeripheral, advertised: String?, rssi: NSNumber?) {
         guard [advertised, device.name].compactMap({ $0 }).contains(where: {
             let normalized = $0.trimmingCharacters(in: .whitespacesAndNewlines).uppercased()
-            return normalized.hasPrefix("BCL603") || normalized.hasPrefix("OPENWALNUT VOICE RING") || normalized.hasPrefix(String(decoding: [73, 90, 49, 54], as: UTF8.self))
+            // The first four Unicode scalars identify the factory BLE name on existing devices.
+            let factoryPrefix: [UInt32] = [73, 90, 49, 54]
+            return normalized.hasPrefix("BCL603") ||
+                normalized.hasPrefix("OPENWALNUT VOICE RING") ||
+                normalized.unicodeScalars.prefix(4).map { $0.value } == factoryPrefix
         }), seen.insert(device.identifier).inserted else { return }
         var item: [String: Any] = ["name": "OpenWalnut Voice Ring", "id": device.identifier.uuidString]
         if let rssi = rssi { item["rssi"] = rssi }
