@@ -1,5 +1,7 @@
 # OpenWalnut Voice Ring iOS API
 
+Follow the [feature guide](./features.md) for complete command and event flows.
+
 Use one session per signed-in account. The host handles authentication, permissions, recording consent and cloud storage. Keep the entire platform payload under `sdk/` together.
 
 ## Integration
@@ -31,6 +33,26 @@ Supply the UI callbacks. Keep the instance until ring.close completes. Use the m
 Use `ring.call(operation, json, reply: callback)`. The callback receives (error, result). Handle a non-nil error first. Decode successful JSON strings with JSONDecoder or JSONSerialization. Release the session after `ring.close { error, result in ... }` completes.
 
 Wait for open before issuing commands. Serialize calls except for stopping active work. After connection loss check `state`, then reconnect or scan if no ID is saved. Never retry destructive actions automatically. Stop active streams and close the session before switching accounts.
+
+## Integration examples
+
+Run the adapter on the main thread of the iOS app. Keep the `FullRing` instance in a long-lived controller or view model and wait for its opened callback. Forward each event JSON string to the same decoder. When the user taps a row from `found`, use its ID to construct the connect options.
+
+```swift
+import Foundation
+
+@MainActor
+func connectSelection(
+    using ring: FullRing,
+    id: String,
+    reply: @escaping (String?, String?) -> Void
+) throws {
+    let options = try JSONSerialization.data(withJSONObject: ["id": id])
+    ring.call("connect", String(decoding: options, as: UTF8.self), reply: reply)
+}
+```
+
+Decode a successful `connect` reply as a JSON object and check `connected`. Send `ring.call("details")` with a reply closure for device information. Use `ring.call("sleep", json, reply: callback)` with an options object that contains `since` in Unix milliseconds. Decode successful `sleep` and `syncHistory` replies as arrays. On iOS, let the host present the system permission prompt from an active foreground screen, and call `ring.close` with a completion handler before replacing the session. See the [feature guide](./features.md) for measurement results, data units and recording.
 
 ## Command reference
 
